@@ -1,0 +1,7 @@
+# ninja log v6
+9	1540	1763109390061610125	CMakeFiles/test_eigen.dir/test/test_eigen.cpp.o	9e8a37fd11f98696
+1128	1169	1763109516541727709	linear_regression_eigen	3c73bdeea5bc2933
+11	65	1763109400342610320	test_eigen	15749699d6e4b0ed
+9	2515	1763109390061223962	CMakeFiles/mnist_eigen.dir/src/mnist_eigen.cpp.o	90e14dfc99206b7f
+11	65	1763109400342465363	mnist_eigen	962393093a931ae4
+9	1128	1763109515423316310	CMakeFiles/linear_regression_eigen.dir/test/linear_regression_eigen.cpp.o	3ad0fd78b49ddd3a

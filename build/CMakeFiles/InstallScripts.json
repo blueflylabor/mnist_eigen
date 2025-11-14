@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

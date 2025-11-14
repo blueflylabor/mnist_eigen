@@ -1,0 +1,5 @@
+/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build/CMakeFiles/mnist_eigen.dir
+/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build/CMakeFiles/test_eigen.dir
+/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build/CMakeFiles/linear_regression_eigen.dir
+/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build/CMakeFiles/edit_cache.dir
+/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build",
+  "command": "/usr/bin/clang++ -DMNIST_DATA_PATH=\\\"/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/data/\\\" -isystem /opt/homebrew/include/eigen3 -O3 -march=native -std=c++11 -arch arm64 -o CMakeFiles/mnist_eigen.dir/src/mnist_eigen.cpp.o -c /Users/jeffwhynot/activity/CLionProjects/mnist_eigen/src/mnist_eigen.cpp",
+  "file": "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/src/mnist_eigen.cpp",
+  "output": "CMakeFiles/mnist_eigen.dir/src/mnist_eigen.cpp.o"
+},
+{
+  "directory": "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build",
+  "command": "/usr/bin/clang++ -isystem /opt/homebrew/include/eigen3 -O3 -march=native -std=c++11 -arch arm64 -o CMakeFiles/test_eigen.dir/test/test_eigen.cpp.o -c /Users/jeffwhynot/activity/CLionProjects/mnist_eigen/test/test_eigen.cpp",
+  "file": "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/test/test_eigen.cpp",
+  "output": "CMakeFiles/test_eigen.dir/test/test_eigen.cpp.o"
+},
+{
+  "directory": "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build",
+  "command": "/usr/bin/clang++ -isystem /opt/homebrew/include/eigen3 -O3 -march=native -std=c++11 -arch arm64 -o CMakeFiles/linear_regression_eigen.dir/test/linear_regression_eigen.cpp.o -c /Users/jeffwhynot/activity/CLionProjects/mnist_eigen/test/linear_regression_eigen.cpp",
+  "file": "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/test/linear_regression_eigen.cpp",
+  "output": "CMakeFiles/linear_regression_eigen.dir/test/linear_regression_eigen.cpp.o"
+}
+]

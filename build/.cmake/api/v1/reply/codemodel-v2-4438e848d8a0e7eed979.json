@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Release-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "MNIST_Eigen",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "linear_regression_eigen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linear_regression_eigen-Release-812a0ac68d7cecd57c06.json",
+					"name" : "linear_regression_eigen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mnist_eigen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mnist_eigen-Release-03c0927687858c2deb98.json",
+					"name" : "mnist_eigen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_eigen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_eigen-Release-842cda1738f29ae5c023.json",
+					"name" : "test_eigen",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen/build",
+		"source" : "/Users/jeffwhynot/activity/CLionProjects/mnist_eigen"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
